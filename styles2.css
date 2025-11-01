@@ -1,0 +1,12 @@
+* {
+    margin: 10px 10px10px 10px;
+}
+h1 {
+    display:flex;
+}
+.class {
+    text-decoration: underline;
+}
+#id {
+    color:red;
+}
